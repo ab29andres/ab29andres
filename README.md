@@ -35,3 +35,10 @@
 | [**TFG · Gestión de restaurante**](https://github.com/ab29andres/TFG_RES) | Proyecto final del DAM: web con reservas, menú, pedidos por mesa, cocina y cuentas de usuario | Python · Flask · MongoDB · bcrypt · HTML/CSS/JS |
 | [**App Inglés**](https://github.com/ab29andres/app-ingles) · [demo](https://ab29andres.github.io/app-ingles/) | Web para practicar los tiempos verbales en inglés, con más de 6.000 ejercicios generados y cuentas de usuario | JavaScript · Firebase Auth |
 | [**Ideathon Telefónica**](https://github.com/ab29andres/IdeathonTelefonica) | Check-in digital para hoteles con las APIs de Open Gateway | Python |
+
+## Certificaciones
+
+- **AI Fluency: Framework and Foundations** · Anthropic (Claude Academy) · 2026 · [verificar](https://academy.claude.com/verify/904f35cdcc3ad7b98e08b127346af761)
+- **Database Programming with SQL** · Oracle Academy · 2024
+- **Java Fundamentals** · Oracle Academy · 2024
+- **Cloud Architecting** · AWS Academy · 2025
